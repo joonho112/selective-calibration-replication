@@ -1,0 +1,55 @@
+# =============================================================================
+# .gitignore for selective-calibration-replication
+# =============================================================================
+
+# --- R session files ---
+.Rproj.user
+.Rhistory
+.RData
+.Ruserdata
+.Rapp.history
+
+# --- R package build artifacts ---
+*.Rcheck/
+*.tar.gz
+
+# --- Bulk / regenerable binary artifacts ---------------------------------
+# .rds and .parquet objects are large and regenerable; ignore them everywhere,
+# then un-ignore ONLY the two shipped trees: the committed grid shards (which
+# let the registered-contrast analysis rerun without Stan) and the derived DGP
+# pool. The fitted TSL15 bundles and the rebuilt analytic sample stay ignored:
+# app_00 and app_01 regenerate them.
+*.rds
+*.parquet
+!/data/grid_shards/**
+!/data/tsl15_calibration.rds
+
+# --- Third-party raw study data (NOT redistributed) ---------------------
+# See data/DATA_ACCESS.md. Raw inputs must never be committed.
+data/tsl15_raw/
+data/bulk/
+
+# --- Generated output (regenerable; ship only the .gitkeep sentinels) ----
+output/**
+!output/
+!output/**/
+!output/**/.gitkeep
+
+# --- Stan compiled models (rebuilt on first run) -------------------------
+*.exe
+*.hpp.o
+
+# --- System files ---
+.DS_Store
+Thumbs.db
+*~
+*.swp
+
+# --- Temporary and cache files ---
+.cache/
+__pycache__/
+*.pyc
+
+# --- IDE files ---
+.vscode/
+.idea/

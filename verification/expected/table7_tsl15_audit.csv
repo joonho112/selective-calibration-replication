@@ -1,0 +1,15 @@
+"estimand","DER_emp","ext_CR2","thm_marg","omega_B","df","df_exact","flag"
+"Frequency of use",1.09,1.03,1.2,0.81,76,76.4505,FALSE
+"Frequency of heavy use",1.25,1.27,1.25,0.85,76,76.2479,TRUE
+"Quantity of use",1.02,0.99,1.34,0.94,93,93.2627,FALSE
+"Peak consumption",1.24,1.29,1.11,0.71,36,35.6843,TRUE
+"Blood alcohol concentration",0.96,1.01,1.08,0.67,47,46.9227,FALSE
+"Combined measures",1.11,1.13,0.98,0.58,28,28.3271,FALSE
+"Follow-up week (within-varying)",2.79,2.98,0.47,0.07,6.3,6.2861,TRUE
+"Long follow-up (within-varying)",2.7,2.72,0.42,0.02,7.4,7.4139,TRUE
+"% college",2.73,0.99,1.25,0.99,13.4,13.362,TRUE
+"% male",3.71,6.4,1.21,0.83,23.7,23.6557,TRUE
+"Attrition",3.84,4.71,0.81,0.43,26.8,26.7791,TRUE
+"C1: heavy - frequency",1.39,1.37,0.41,0.01,17.2,17.1527,TRUE
+"C2: grand outcome mean",1.12,1.13,1.37,0.96,94,94.0076,FALSE
+"C3: quantity - BAC",0.92,0.92,0.42,0.02,9.7,9.7088,FALSE

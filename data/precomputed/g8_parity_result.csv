@@ -1,0 +1,6 @@
+"pair","n","median_dev","p99_dev","max_dev","pct_gt_1e2","pct_gt_10pct","section","n_usable","n_rk_na","n_nonconv"
+"CE:M1/M3",931555,2.72939159854567e-16,4.92051685932866e-15,1.22598688456255e-14,0,0,"parity",NA,NA,NA
+"CHE:M2/M6",972622,0,0,0,0,0,"parity",NA,NA,NA
+"OVERALL",1904177,0,4.17869275699379e-15,1.22598688456255e-14,0,0,"parity",NA,NA,NA
+"CE:M1/M3",982500,NA,NA,NA,NA,NA,"audit",931555,50938,50938
+"CHE:M2/M6",982500,NA,NA,NA,NA,NA,"audit",972622,9878,9878

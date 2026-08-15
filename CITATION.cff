@@ -1,0 +1,41 @@
+cff-version: 1.2.0
+title: >-
+  Replication Package: Which Coefficients Need Correction?
+  Design-Effect-Ratio Diagnostics and Selective Calibration for
+  Bayesian Meta-Analysis With Dependent Effect Sizes
+message: >-
+  If you use this replication package, please cite the associated
+  paper using the metadata in this file.
+type: software
+authors:
+  - given-names: JoonHo
+    family-names: Lee
+    email: jlee296@ua.edu
+    affiliation: The University of Alabama
+    orcid: 'https://orcid.org/0009-0006-4019-8703'
+repository-code: 'https://github.com/joonho112/selective-calibration-replication'
+keywords:
+  - dependent effect sizes
+  - Bayesian meta-analysis
+  - robust variance estimation
+  - calibrated Bayes
+  - design effect
+  - selective calibration
+  - replication
+license: MIT
+preferred-citation:
+  type: article
+  authors:
+    - given-names: JoonHo
+      family-names: Lee
+      email: jlee296@ua.edu
+      affiliation: The University of Alabama
+      orcid: 'https://orcid.org/0009-0006-4019-8703'
+  title: >-
+    Which Coefficients Need Correction? Design-Effect-Ratio Diagnostics
+    and Selective Calibration for Bayesian Meta-Analysis With Dependent
+    Effect Sizes
+  year: 2026
+  journal: arXiv preprint
+  # The identifier and DOI will be added once the preprint is posted.
+  notes: 'arXiv preprint (identifier forthcoming)'
