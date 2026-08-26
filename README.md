@@ -8,7 +8,7 @@ This repository is the replication package for
 > **Which Coefficients Need Correction? Design-Effect-Ratio Diagnostics and
 > Selective Calibration for Bayesian Meta-Analysis With Dependent Effect Sizes.**
 > JoonHo Lee (2026).
-> arXiv preprint (identifier forthcoming).
+> Preprint. Zenodo. <https://doi.org/10.5281/zenodo.22117610>
 
 It reproduces every table, figure, and reported number in the paper: the
 theorem verification, both simulation studies, and the applied audit of the
@@ -197,14 +197,16 @@ input, is in [`data/DATA_ACCESS.md`](data/DATA_ACCESS.md).
 ## Citation
 
 ```bibtex
-@article{lee2026selective,
-  author  = {Lee, JoonHo},
-  title   = {Which Coefficients Need Correction? Design-Effect-Ratio Diagnostics
-             and Selective Calibration for {Bayesian} Meta-Analysis With
-             Dependent Effect Sizes},
-  year    = {2026},
-  journal = {arXiv preprint},
-  note    = {arXiv preprint (identifier forthcoming)}
+@misc{lee2026selective,
+  author       = {Lee, JoonHo},
+  title        = {Which Coefficients Need Correction? {Design-Effect-Ratio}
+             Diagnostics and Selective Calibration for {Bayesian}
+             Meta-Analysis With Dependent Effect Sizes},
+  year         = {2026},
+  organization = {Zenodo},
+  note         = {Preprint},
+  doi          = {10.5281/zenodo.22117610},
+  url          = {https://doi.org/10.5281/zenodo.22117610}
 }
 ```
 
@@ -213,13 +215,13 @@ The identifier and DOI will be added here once the preprint is posted.
 The pipeline depends on the companion R package:
 
 ```bibtex
-@manual{bayesRVE,
-  author = {Lee, JoonHo},
-  title  = {{bayesRVE}: {Bayesian} Meta-Analysis with Robust Variance Estimation
-            via {Cholesky} Calibration Correction},
-  year   = {2026},
-  note   = {R package version 0.7.0},
-  url    = {https://joonho112.github.io/bayesRVE/}
+@Manual{bayesRVE,
+  author  = {Lee, JoonHo and Tipton, Elizabeth},
+  title   = {bayesRVE: Bayesian Meta-Analysis with Robust Variance Estimation
+             via Cholesky Calibration Correction},
+  year    = {2026},
+  note    = {R package version 0.7.0},
+  url     = {https://joonho112.github.io/bayesRVE/}
 }
 ```
 

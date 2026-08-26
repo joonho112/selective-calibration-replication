@@ -24,7 +24,7 @@ keywords:
   - replication
 license: MIT
 preferred-citation:
-  type: article
+  type: generic
   authors:
     - given-names: JoonHo
       family-names: Lee
@@ -36,6 +36,6 @@ preferred-citation:
     and Selective Calibration for Bayesian Meta-Analysis With Dependent
     Effect Sizes
   year: 2026
-  journal: arXiv preprint
-  # The identifier and DOI will be added once the preprint is posted.
-  notes: 'arXiv preprint (identifier forthcoming)'
+  doi: 10.5281/zenodo.22117610
+  url: 'https://doi.org/10.5281/zenodo.22117610'
+  notes: 'Preprint (not peer reviewed), deposited on Zenodo.'
